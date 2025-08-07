@@ -1,0 +1,15 @@
+[0.947s] Invoking command in '/home/webots/ros2_test_ws/build/my_robot_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/webots/ros2_test_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/webots/ros2_test_ws/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/webots/ros2_test_ws/build/my_robot_controller/build --no-deps symlink_data
+[1.312s] running develop
+[1.551s] running egg_info
+[1.574s] writing my_robot_controller.egg-info/PKG-INFO
+[1.575s] writing dependency_links to my_robot_controller.egg-info/dependency_links.txt
+[1.575s] writing requirements to my_robot_controller.egg-info/requires.txt
+[1.575s] writing top-level names to my_robot_controller.egg-info/top_level.txt
+[1.623s] reading manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[1.623s] writing manifest file 'my_robot_controller.egg-info/SOURCES.txt'
+[1.647s] running build_ext
+[1.647s] Creating /home/webots/ros2_test_ws/install/my_robot_controller/lib/python3.12/site-packages/my-robot-controller.egg-link (link to .)
+[1.648s] 
+[1.648s] Installed /home/webots/ros2_test_ws/build/my_robot_controller
+[1.648s] running symlink_data
+[1.673s] Invoked command in '/home/webots/ros2_test_ws/build/my_robot_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/webots/ros2_test_ws/build/my_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/webots/ros2_test_ws/install/my_robot_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/webots/ros2_test_ws/build/my_robot_controller/build --no-deps symlink_data

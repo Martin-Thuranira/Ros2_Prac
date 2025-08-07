@@ -1,0 +1,50 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/webots/robotis_ws/install/op3_action_editor/include/**",
+        "/home/webots/robotis_ws/install/open_cr_module/include/**",
+        "/home/webots/robotis_ws/install/op3_walking_module/include/**",
+        "/home/webots/robotis_ws/install/op3_tuning_module/include/**",
+        "/home/webots/robotis_ws/install/op3_online_walking_module/include/**",
+        "/home/webots/robotis_ws/install/op3_offset_tuner_server/include/**",
+        "/home/webots/robotis_ws/install/op3_localization/include/**",
+        "/home/webots/robotis_ws/install/op3_direct_control_module/include/**",
+        "/home/webots/robotis_ws/install/op3_base_module/include/**",
+        "/home/webots/robotis_ws/install/op3_kinematics_dynamics/include/**",
+        "/home/webots/robotis_ws/install/op3_head_control_module/include/**",
+        "/home/webots/robotis_ws/install/op3_balance_control/include/**",
+        "/home/webots/robotis_ws/install/robotis_math/include/**",
+        "/home/webots/robotis_ws/install/robotis_controller/include/**",
+        "/home/webots/robotis_ws/install/op3_action_module/include/**",
+        "/home/webots/robotis_ws/install/robotis_framework_common/include/**",
+        "/home/webots/robotis_ws/install/robotis_device/include/**",
+        "/home/webots/robotis_ws/install/robotis_controller_msgs/include/**",
+        "/home/webots/robotis_ws/install/rf_gz_bridge/include/**",
+        "/home/webots/robotis_ws/install/op3_webots_ros2/include/**",
+        "/home/webots/robotis_ws/install/op3_walking_module_msgs/include/**",
+        "/home/webots/robotis_ws/install/op3_tuning_module_msgs/include/**",
+        "/home/webots/robotis_ws/install/op3_online_walking_module_msgs/include/**",
+        "/home/webots/robotis_ws/install/op3_offset_tuner_msgs/include/**",
+        "/home/webots/robotis_ws/install/op3_camera_setting_tool/include/**",
+        "/home/webots/robotis_ws/install/op3_camera_setting_tool_msgs/include/**",
+        "/home/webots/robotis_ws/install/op3_ball_detector_msgs/include/**",
+        "/home/webots/robotis_ws/install/op3_action_module_msgs/include/**",
+        "/home/webots/robotis_ws/install/dynamixel_sdk_custom_interfaces/include/**",
+        "/home/webots/robotis_ws/install/dynamixel_sdk/include/**",
+        "/opt/ros/jazzy/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
